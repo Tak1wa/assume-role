@@ -1,3 +1,5 @@
+# assume-role
+
 This tool will request and set temporary credentials in your shell environment variables for a given role.
 
 ## Installation
