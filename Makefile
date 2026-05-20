@@ -1,4 +1,10 @@
-.PHONY: test clean bin
+.PHONY: test clean bin fmt vet
+
+fmt:
+	go fmt $(shell go list ./... | grep -v /vendor/)
+
+vet:
+	go vet $(shell go list ./... | grep -v /vendor/)
 
 bin/assume-role: *.go
 	go build -o $@ .
